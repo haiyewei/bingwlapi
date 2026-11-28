@@ -1,6 +1,23 @@
 {
   "images": [
     {
+      "startdate": "20261128",
+      "fullstartdate": "202611282300",
+      "enddate": "20261129",
+      "url": "/th?id=OHR.SommaroyBridge_DE-DE0389158683_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.SommaroyBridge_DE-DE0389158683",
+      "copyright": "Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen (© Roberto Moiola/Sysaworld/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Sommar%C3%B8y+Norwegen&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
+      "title": "Brücken schlagen",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "5e0276a6c7d24e959574ea19f6c2b59a",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    },
+    {
       "startdate": "20261127",
       "fullstartdate": "202611272300",
       "enddate": "20261128",
