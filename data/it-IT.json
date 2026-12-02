@@ -1,6 +1,23 @@
 {
   "images": [
     {
+      "startdate": "20261202",
+      "fullstartdate": "202612022300",
+      "enddate": "20261203",
+      "url": "/th?id=OHR.FicasBenghalensis_IT-IT7386722000_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.FicasBenghalensis_IT-IT7386722000",
+      "copyright": "Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures)",
+      "copyrightlink": "https://www.bing.com/search?q=Parco+Nazionale+di+Ranthambore&form=hpcapt",
+      "title": "Radici nel passato",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "87eaa17fac57f5ffef4a1f8989c0d789",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    },
+    {
       "startdate": "20261201",
       "fullstartdate": "202612012300",
       "enddate": "20261202",
