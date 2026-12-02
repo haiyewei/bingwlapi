@@ -1,6 +1,23 @@
 {
   "images": [
     {
+      "startdate": "20261202",
+      "fullstartdate": "202612022300",
+      "enddate": "20261203",
+      "url": "/th?id=OHR.FicasBenghalensis_DE-DE0055546952_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.FicasBenghalensis_DE-DE0055546952",
+      "copyright": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)",
+      "copyrightlink": "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
+      "title": "In der Geschichte verwurzelt",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "625cb077e0de2fd4cbbedfb489fc3cc2",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    },
+    {
       "startdate": "20261201",
       "fullstartdate": "202612012300",
       "enddate": "20261202",
