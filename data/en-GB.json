@@ -1,6 +1,23 @@
 {
   "images": [
     {
+      "startdate": "20270101",
+      "fullstartdate": "202701010000",
+      "enddate": "20270102",
+      "url": "/th?id=OHR.TreeLions_EN-GB1743366444_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.TreeLions_EN-GB1743366444",
+      "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+      "copyrightlink": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate%3a%2220270101_0000%22",
+      "title": "New Year naps",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_TreeLions%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "e13b74b5d18d118d54204a28274b9540",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    },
+    {
       "startdate": "20261231",
       "fullstartdate": "202612310000",
       "enddate": "20270101",
